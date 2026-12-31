@@ -8,7 +8,7 @@ import static mechanics.GameObject.*;
 public class Forest {
     public static void caseForest(int inputUser)throws InterruptedException{
      if(Menu.unlockL >= 2){
-        /*util.Menu.loadingScreen("Ты идешь в лес");*/
+        util.Menu.loadingScreen("Ты идешь в лес");
         Forest.menusForest();
     }else{
          System.out.print("\u001B[19;2H");
