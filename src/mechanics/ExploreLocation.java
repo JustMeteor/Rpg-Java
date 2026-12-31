@@ -44,7 +44,7 @@ public class ExploreLocation {
             int inputUser = inputInt(21,2,18,2);
             if(inputUser == 0){clear(); break;}
             if(inputUser == 1){
-             var item = loot[random.nextInt(loot.length - 1)];
+             var item = loot[random.nextInt(loot.length)];
              switch(random.nextInt(1, loot.length + 6)){
               case 1,2,3,4,5 -> {showText(18,"Ты идешь",500);combatLog("Ты ничего не нашел");}
               case 6 -> {
