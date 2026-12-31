@@ -181,7 +181,7 @@ public static void shop()throws InterruptedException{
          ║∧∧∧                                                    ∧∧∧║\s
          ╚══════════════════════════════════════════════════════════╝\s        
          """);
- int cooldownMillis = 5000;
+ int cooldownMillis = 120000;
  long currentTime = System.currentTimeMillis();
  if(currentTime - lastTime >= cooldownMillis){
     for(int i = 0;i < 8;i++){
